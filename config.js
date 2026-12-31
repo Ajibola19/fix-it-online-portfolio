@@ -1,3 +1,2 @@
-// Set these public Supabase values after creating the project.
-window.SUPABASE_URL = "";
-window.SUPABASE_KEY = "";
+window.SUPABASE_URL = "https://nxaghkpymmbokesujbsv.supabase.co";
+window.SUPABASE_KEY = "sb_publishable_g9tjmSnKuyrO8qaqCKLMEQ_hxnMApAd";
